@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123b67">
+<meta name="description" content="Jihad-এর BUET প্রস্তুতির দৈনিক রুটিন">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon.svg">
+<title>Jihad's Routine | BUET Dream</title>
+<style>
+:root{--navy:#123b67;--blue:#1769aa;--bg:#f3f6fb;--card:#fff;--text:#172435;--muted:#64748b;--line:#e5eaf1;--gold:#f5c542;--green:#16834a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif}
+.wrap{max-width:760px;margin:auto;padding:16px}
+.hero{background:linear-gradient(135deg,#102f52,#1769aa);color:#fff;border-radius:20px;padding:24px 18px;text-align:center;box-shadow:0 8px 24px #123b6725}
+.hero .tag{color:var(--gold);font-weight:800;letter-spacing:1px;font-size:13px}
+h1{font-size:26px;margin:7px 0}
+.hero p{margin:4px 0 0;color:#e5efff}
+.datebar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:14px 2px;color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:13px 0;box-shadow:0 3px 12px #0f172a08}
+h2{font-size:19px;margin:0 0 12px;color:var(--navy)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td{padding:10px 7px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700;color:var(--blue);width:37%;white-space:nowrap}
+.pill{display:inline-block;background:#eaf3ff;color:#15518a;border-radius:99px;padding:3px 8px;font-size:12px;font-weight:700}
+.coaching{background:#fff8df;color:#775600}
+.prayer{background:#eaf8ef;color:#17683d}
+.progressrow{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.track{height:9px;background:#e9eef5;border-radius:99px;overflow:hidden;margin:10px 0}
+.fill{height:100%;width:0;background:var(--green);transition:width .2s}
+.task{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.task:last-child{border:0}
+.task input{width:19px;height:19px;accent-color:var(--green);margin:1px 0 0}
+.task.done span{text-decoration:line-through;color:#8994a3}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+button{border:0;border-radius:10px;padding:10px 14px;font:inherit;font-weight:700;cursor:pointer}
+.primary{background:var(--navy);color:#fff}
+.secondary{background:#edf2f7;color:#334155}
+.note{font-size:13px;color:var(--muted);line-height:1.6}
+.quote{background:#102f52;color:#fff;text-align:center;border-radius:14px;padding:17px;font-weight:800;letter-spacing:.4px}
+.quote small{display:block;color:var(--gold);font-weight:600;margin-top:5px}
+@media(max-width:420px){.wrap{padding:11px}.hero{padding:20px 13px}h1{font-size:23px}td{font-size:13px;padding:9px 5px}td:first-child{width:39%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="tag">BUET DREAM 2028</div>
+    <h1>জিহাদের দৈনিক রুটিন</h1>
+    <p>HSC 1st Year • Science</p>
+  </header>
+  <div class="datebar"><span id="today"></span><span id="clock"></span></div>
+
+  <section class="card">
+    <h2>⏰ দৈনিক সময়সূচি</h2>
+    <table>
+      <tr><td>ফজরের সময়</td><td><span class="pill prayer">ফজরের নামাজ</span></td></tr>
+      <tr><td>৬:৪৫–৭:৩০</td><td>ঘুম থেকে ওঠা, নাশতা ও কলেজের প্রস্তুতি</td></tr>
+      <tr><td>৮:০০–১২:০০</td><td>কলেজ</td></tr>
+      <tr><td>১২:০০–১:১৫</td><td>বাসায় ফেরা, যোহরের নামাজ ও দুপুরের খাবার</td></tr>
+      <tr><td>১:১৫–২:৪৫</td><td>বিশ্রাম / দুপুরের ঘুম</td></tr>
+      <tr><td>৩:০০–৪:১৫</td><td>উচ্চতর গণিত</td></tr>
+      <tr><td>৪:১৫–৪:৩০</td><td>বিরতি</td></tr>
+      <tr><td>৪:৩০–৫:৪৫</td><td>পদার্থবিজ্ঞান</td></tr>
+      <tr><td>৫:৪৫–৬:১৫</td><td>নামাজ ও বিরতি (আজানের সময় অনুযায়ী)</td></tr>
+      <tr><td>৬:১৫–৬:৪৫</td><td>রসায়ন ও হালকা নাশতা</td></tr>
+      <tr><td>৭:০০–৮:৩০</td><td><span class="pill coaching">HSC একাডেমিক কোচিং ১</span></td></tr>
+      <tr><td>৮:৩০–৯:১৫</td><td>নামাজ, খাবার ও বিরতি</td></tr>
+      <tr><td>৯:১৫–১০:৪৫</td><td><span class="pill coaching">HSC একাডেমিক কোচিং ২</span></td></tr>
+      <tr><td>১০:৪৫–১১:১৫</td><td>বাসায় ফেরা / ফ্রেশ হওয়া</td></tr>
+      <tr><td>১১:১৫–১১:৩০</td><td>দিনের পড়া সংক্ষেপে রিভিশন</td></tr>
+      <tr><td>১১:৩০–১২:০০</td><td>ঘুমের প্রস্তুতি ও ঘুম</td></tr>
+    </table>
+    <p class="note">নামাজের নির্দিষ্ট সময় প্রতিদিনের স্থানীয় আজান অনুযায়ী মিলিয়ে নেবে। ফজরের পর পর্যাপ্ত ঘুম নিশ্চিত করতে প্রয়োজনে রাতের ঘুম ও সকালের সময় সামঞ্জস্য করবে।</p>
+  </section>
+
+  <section class="card">
+    <h2>📚 প্রতিদিনের পড়ার লক্ষ্য</h2>
+    <table>
+      <tr><td>গণিত</td><td>১০–১৫টি অঙ্ক ও সূত্র অনুশীলন</td></tr>
+      <tr><td>পদার্থবিজ্ঞান</td><td>একটি টপিক বুঝে অঙ্ক অনুশীলন</td></tr>
+      <tr><td>রসায়ন</td><td>একটি টপিক, বিক্রিয়া ও সমস্যা</td></tr>
+      <tr><td>কোচিং</td><td>ক্লাসের নোট ও বাড়ির কাজ রিভিশন</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <div class="progressrow">
+      <h2 style="margin:0">✅ আজকের চেকলিস্ট</h2>
+      <strong id="count">০/৯</strong>
+    </div>
+    <div class="track"><div class="fill" id="fill"></div></div>
+    <div id="tasks">
+      <label class="task"><input type="checkbox"><span>পাঁচ ওয়াক্ত নামাজ আদায়</span></label>
+      <label class="task"><input type="checkbox"><span>কলেজের ক্লাস সম্পন্ন</span></label>
+      <label class="task"><input type="checkbox"><span>উচ্চতর গণিত অনুশীলন</span></label>
+      <label class="task"><input type="checkbox"><span>পদার্থবিজ্ঞান অনুশীলন</span></label>
+      <label class="task"><input type="checkbox"><span>রসায়ন পড়া</span></label>
+      <label class="task"><input type="checkbox"><span>কোচিংয়ের পড়া রিভিশন</span></label>
+      <label class="task"><input type="checkbox"><span>আজকের ভুলগুলো সংশোধন</span></label>
+      <label class="task"><input type="checkbox"><span>মোবাইল ব্যবহারে নিয়ন্ত্রণ</span></label>
+      <label class="task"><input type="checkbox"><span>পর্যাপ্ত ঘুম</span></label>
+    </div>
+    <div class="btnrow">
+      <button class="primary" id="reset">আজকের তালিকা রিসেট</button>
+    </div>
+    <p class="note">চেকলিস্টের অগ্রগতি এই ব্রাউজারেই সেভ থাকবে। নতুন দিনের জন্য রিসেট করতে পারবে।</p>
+  </section>
+
+  <section class="card">
+    <h2>📱 মোবাইল ব্যবহারের নিয়ম</h2>
+    <p style="margin:0">বিনোদনের জন্য দিনে মোট ৩০–৪৫ মিনিট। পড়ার সময় নোটিফিকেশন বন্ধ রাখবে এবং ঘুমের আগে মোবাইল সরিয়ে রাখবে।</p>
+  </section>
+  <div class="quote">DREAM BIG • WORK CONSISTENTLY<small>TARGET: BUET</small></div>
+</div>
+<script>
+const bn=n=>String(n).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
+function updateClock(){
+ const now=new Date();
+ document.getElementById("today").textContent=now.toLocaleDateString("bn-BD",{weekday:"long",year:"numeric",month:"long",day:"numeric"});
+ document.getElementById("clock").textContent=now.toLocaleTimeString("bn-BD",{hour:"2-digit",minute:"2-digit"});
+}
+updateClock();setInterval(updateClock,30000);
+const boxes=[...document.querySelectorAll('#tasks input')];
+const key='jihadRoutineChecks-'+new Date().toDateString();
+function refresh(){
+ const n=boxes.filter(b=>b.checked).length;
+ document.getElementById('count').textContent=bn(n)+"/"+bn(boxes.length);
+ document.getElementById('fill').style.width=(n/boxes.length*100)+"%";
+ boxes.forEach(b=>b.parentElement.classList.toggle('done',b.checked));
+ try{localStorage.setItem(key,JSON.stringify(boxes.map(b=>b.checked)))}catch(e){}
+}
+try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved)boxes.forEach((b,i)=>b.checked=!!saved[i])}catch(e){}
+boxes.forEach(b=>b.addEventListener('change',refresh));
+document.getElementById('reset').addEventListener('click',()=>{boxes.forEach(b=>b.checked=false);refresh()});
+refresh();
+</script>
+<script>
+if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(err => console.log("Offline setup:", err));
+  });
+}
+</script>
+</body>
+</html>

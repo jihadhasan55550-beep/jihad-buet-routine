@@ -1,0 +1,19 @@
+{
+  "name": "Jihad's BUET Routine",
+  "short_name": "BUET Routine",
+  "description": "জিহাদের দৈনিক পড়াশোনা, কলেজ ও কোচিং রুটিন",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#123b67",
+  "lang": "bn",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
